@@ -1,0 +1,133 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #a0b9ff;
+    color: #3d3d3d;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+header {
+    background-color: #accfff;
+    padding: 20px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#banner {
+    background-color: #a1a6ef;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#banner img {
+    max-width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+#serviços {
+    background-color: #9dcdf9;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#HORÁRIOS {
+    background-color: #9dcdf9;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#clientes {
+    background-color: #9dcdf9;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#contato {
+    background-color: #9dcdf9;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+nav {
+    background-color: #9dcdf9;
+    padding: 35px;
+}
+
+nav ul li {
+    display: inline;
+    padding: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1b1f25;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: rgb(139, 141, 233);
+}
+
+#clientes table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+#clientes td {
+    width: 33.33%;
+    padding: 10px;
+    text-align: center;
+}
+
+#clientes img {
+    width: 150px;
+    max-width: 100%;
+}
+
+#contato form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#contato input,
+#contato textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #3d3d3d;
+    border-radius: 5px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+#contato button {
+    width: fit-content;
+    padding: 8px 16px;
+    border: 1px solid #3d3d3d;
+    border-radius: 5px;
+    background-color: #accfff;
+    color: #3d3d3d;
+    cursor: pointer;
+}
+
+#contato button:hover {
+    background-color: #a1a6ef;
+}
+
+footer {
+    padding: 20px;
+}
